@@ -42,6 +42,5 @@ patches-source = "crimera/piko"
 patches-version = "dev"
 rv-brand = "Piko"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.twitter.android"
-version = "latest"
 included-patches = "'NewX: Restore Twitter branding'"
 enable-update-checks = true
