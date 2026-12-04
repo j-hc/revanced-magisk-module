@@ -1,6 +1,6 @@
 {
-  "version": "v21.30.216 (patches 2.4.0.mpp)",
-  "versionCode": 20221130,
-  "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221130/youtube-morphe-module-v21.30.216-all.zip",
+  "version": "v21.35.448 (patches 2.5.0.mpp)",
+  "versionCode": 20221133,
+  "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221133/youtube-morphe-module-v21.35.448-all.zip",
   "changelog": "https://raw.githubusercontent.com/j-hc/revanced-magisk-module/update/build.md"
 }
